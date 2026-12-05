@@ -2,6 +2,8 @@
 
 A small Python script where an AI model (Gemini) calls one function, `get_price`, to look up a menu price in a local file (`prices.json`). It shows the tool-use loop one step at a time. Standard library only, no packages to install.
 
+Built with AI assistance (Claude). I ran it against the real Gemini API and I can explain each step below.
+
 ## Run it
 
 1. Get a free API key from [Google AI Studio](https://aistudio.google.com/apikey).
