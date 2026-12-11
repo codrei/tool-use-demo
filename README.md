@@ -42,3 +42,7 @@ If the product is not on the menu, `get_price` returns an error message and the 
 
 - It has one function and one data file. A real system would add more functions and check the arguments before running them.
 - It uses Gemini's free tier, so it can fail with a quota error (HTTP 429) when the free limit is reached. The script prints the error and stops.
+
+## License
+
+MIT. See `LICENSE`.
